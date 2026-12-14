@@ -49,11 +49,13 @@ a:hover {
     /* padding-right: 30px; */
     gap: 48px;
     flex: 1;
+    align-items: center;
+    justify-content: center;
 }
 
 /* spacer div right under the navbar */
 .nav-spacer {
-  /* height: var(--nav-h); */
+  height: var(--nav-h);
 }
 
 .nav-button {

@@ -11,7 +11,7 @@ export default function Footer () {
                 <div style={{display:"flex", gap:"4rem", alignItems:"center"}}>
 
                     <img src={logo} alt="WiCyS Logo" className="logo"/>
-                    <p style={{fontSize: "medium"}}>We love our committed members and community. 
+                    <p style={{fontSize: "larger"}}>We love our committed members and community. 
                         <br /> Remember to stay involved, and keep up with WiCyS!</p>
                 </div>
                     <p style={{color: "#384E77", fontSize: "larger", lineHeight: 2}}>© {new Date().getFullYear()} WiCyS UIC Chapter</p> 
@@ -38,7 +38,7 @@ export default function Footer () {
             </div>
             </footer>
         
-        <p style={{fontSize:"medium"}}>Made with <a href="https://github.com/UIC-WiCyS/WiCySWebsite" target="_blank">{" <3 "}</a> by WiCyS</p>
+        <p style={{fontSize:"large"}}>Made with <a style={{color:"#B1D34A"}} href="https://github.com/UIC-WiCyS/WiCySWebsite" target="_blank">{" <3 "}</a> by WiCyS</p>
 
         </div>
     );

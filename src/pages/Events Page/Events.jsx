@@ -20,9 +20,11 @@ export default function Events() {
 							}
 
 							{Array.from(semester.events).map((item)=>
-								<div key={item.img}>
-									{/* <img src={new URL(`../../assets/eventFlyers/${item.img}`, import.meta.url).href} alt={item.alt} />  */}
-									<img className="flyer" src={`eventFlyers/${item.img}`} alt={item.alt} /> 
+								<div key={item.img} style={{cursor: `${item.link ? "pointer":"default"}`}}>
+									<a href={item.link} target="_blank" >
+										{/* <img src={new URL(`../../assets/eventFlyers/${item.img}`, import.meta.url).href} alt={item.alt} />  */}
+										<img className="flyer" src={`eventFlyers/${item.img}`} alt={item.alt} /> 
+									</a>
 								</div>
 							)}
 						</div>

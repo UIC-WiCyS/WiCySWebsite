@@ -4,11 +4,13 @@ export const eventsData = [
         events: [
                 // {
                 //     img: "",
-                //     alt: ""
+                //     alt: "",
+                //     link: ""
                 // },
                 // {
                 //     img: "",
-                //     alt: ""
+                //     alt: "",
+                //     link: ""
                 // },
                 ],
     },
@@ -26,11 +28,13 @@ export const eventsData = [
             },
             {
                 img: "fall26/cisco_office_visit.png",
-                alt: "WiCyS x Cisco Office Visit"
+                alt: "WiCyS x Cisco Office Visit",
+                link: "https://luma.com/0s7hm4te"
             },
             {
                 img: "fall26/ditl_soc_analyst.png",
-                alt: "Day in the Life of a SOC Analyst"
+                alt: "Day in the Life of a SOC Analyst",
+                link: "https://luma.com/ggpxoi8s"
             },
             {
                 img: "fall26/henna_and_chai.png",
@@ -38,7 +42,8 @@ export const eventsData = [
             },
             {
                 img: "fall26/hackoween_26.png",
-                alt: "Hack-o-Ween: Mini-CTF"
+                alt: "Hack-o-Ween: Mini-CTF",
+                link: "https://luma.com/0xvry1k7"
             },
             {
                 img: "fall26/thrift_store.png",
@@ -46,7 +51,8 @@ export const eventsData = [
             },
             {
                 img: "fall26/wicys_x_morningstar.png",
-                alt: "WiCyS x Morningstar: Incident Response"
+                alt: "WiCyS x Morningstar: Incident Response",
+                link: "https://luma.com/ufkfe3fe"
             },
             {
                 img: "fall26/hot_chocolate_break.png",
@@ -54,7 +60,8 @@ export const eventsData = [
             },
             {
                 img: "fall26/wicys_x_aon_fall26.png",
-                alt: "WiCyS x Aon Panel Talk"
+                alt: "WiCyS x Aon Panel Talk",
+                link: "https://luma.com/srdgl4tj"
             },
             {
                 img: "fall26/convenience_store_popup.png",
@@ -62,15 +69,18 @@ export const eventsData = [
             },
             {
                 img: "fall26/backdoors&breaches.png",
-                alt: "Backdoors & Breaches Game Day"
+                alt: "Backdoors & Breaches Game Day",
+                link: "https://luma.com/v2kfqvdz"
             },
             {
                 img: "fall26/wicys_x_wics_ctf.webp",
-                alt: ""
+                alt: "WiCyS x WiCS Mini CTF!",
+                link: "https://docs.google.com/forms/d/e/1FAIpQLSf3vAd_505hyXeF1iORkYQJv89beK6DOqheyPrAACIyH0M6yA/viewform"
             },
             {
                 img: "fall26/wicys_x_google.png",
-                alt: "WiCyS x Google Michael Moss"
+                alt: "WiCyS x Google Michael Moss",
+                link: "https://luma.com/jsa929yj"
             },
             {
                 img: "fall26/fall26_croffles.png",
@@ -78,24 +88,18 @@ export const eventsData = [
             },
             {
                 img: "fall26/bluecon.png",
-                alt: "BlueCon Gathering with WiCyS"
+                alt: "BlueCon Gathering with WiCyS",
+                link: "https://luma.com/yvs0ko2x"
             },
             {
                 img: "fall26/fall26_first_gbm.webp",
-                alt: "First General Board Meeting"
+                alt: "First General Board Meeting",
+                link: "https://luma.com/z600epm5"
             },
             {
                 img: "fall26/fall26_involvement_fair.webp",
                 alt: "Involvement Fair"
             },
-            {
-                img: "",
-                alt: ""
-            },
-            // {
-            //     img: "",
-            //     alt: ""
-            // },
         ],
     },
     {

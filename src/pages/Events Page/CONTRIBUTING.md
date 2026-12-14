@@ -11,7 +11,8 @@ The primary file you will be contributing to is `eventsData.ts`. The element in 
 2. Within `src/pages/Events Page/eventsData.ts`, move any past events into the `events` array under `Previous`. 
     * Make sure it is placed in chronological order (newest at the top, oldest at the bottom). 
 3. Add the new event under the `events` array under `Current` with the correct image path and alt text. 
-4. Make an announcement about the event in the Announcements page!
+4. If there is a RSVP link, add it to the element's information. If there is no link, no need to do anything else.
+5. Make an announcement about the event in the Announcements page!
 
 # End of Semester
 1. If the semester has finished, make a new element under the `eventsData` array and name it the corresponding semester name.

@@ -111,7 +111,7 @@ body {
 }
 
 .tagline {
-  font-family: "Inter", sans-serif;
+  /* font-family: "Inter", sans-serif; */
   font-size: 30px;
   color: white;
   display: flex;
@@ -203,15 +203,18 @@ body {
 
 /* ===== Mission section ===== */
 .mission {
+  display: flex;
+  flex-direction: column;
   margin: 200px auto;
+  padding: 24px;
+}
+
+.mission, .mission-box {
   background-color: #061E37;
-  
   display: flex;
   align-items: center;
-  flex-direction: row;
   justify-content: center;
   gap: clamp(18px, 4vw, 60px);
-  padding: 24px;
   width: 100%;
 }
 
@@ -233,8 +236,8 @@ body {
   text-align: left;
   color: #68A1C1;
   padding: 16px;
-  font-family: 'Inter', monospace;
-  font-size: 16px;
+  /* font-family: 'Inter', monospace; */
+  font-size: 24px;
 }
 
 .mission-text h2 {
@@ -401,14 +404,11 @@ body {
 
 
 .sponsors-card {
-  
   width: 220px;
   height: 150px;
-  
   border-radius: 10px;
   background-color: #01172F;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
-
+  box-shadow: 0 5px 35px rgba(56, 78, 119, 0.75);
   display: flex;
   align-items: center;
   justify-content: center;

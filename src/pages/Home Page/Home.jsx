@@ -8,14 +8,8 @@ import VantaBackground from "./VantaBackground.jsx"
 import coda_pic from "../../assets/pics/MainPage/coda_pic.jpg";
 import pic1 from "../../assets/pics/MainPage/Photo1.JPG";
 import pic2 from "../../assets/pics/MainPage/Photo2.JPG";
-import screen from "../../assets/pics/MainPage/screen.svg";
-import pic3 from "../../assets/pics/MainPage/wicys_group_photo.png";
-import pic5 from "../../assets/pics/MainPage/love-bug.png";
-import pic4 from "../../assets/pics/MainPage/Photo4.svg";
-import zebra from "../../assets/pics/MainPage/zebra.svg";
-import imanage from "../../assets/pics/MainPage/imanage.svg";
 import logicGate from "../../assets/pics/MainPage/logicGateLogo.png";
-import tetris from "../../assets/pics/MainPage/tetris.svg";
+import pic4 from "../../assets/pics/MainPage/heart.jpg";
 
 const IMAGES = [coda_pic];
 
@@ -89,16 +83,18 @@ export default function Home() {
         </section>
 
         <section className="mission">
-          <div className="mission-card">
-            <h1>OUR MISSION</h1>
-            <p>“Recruit, retain, and advance women in cybersecurity.”</p>
-            <p style={{color:"#C2CEAF", fontSize: "clamp(20px, 2vw, 18px)", textAlign: "left", padding:"0px 5vw"}}>— WiCyS National Mission</p>
-          </div>
+          <h1>OUR MISSION</h1>
+          <div className="mission-box">  
+            <div className="mission-card">
+              <p>“Recruit, retain, and advance women in cybersecurity.”</p>
+              <p style={{color:"#C2CEAF", fontSize: "clamp(20px, 2vw, 18px)", textAlign: "left", padding:"0px 5vw"}}>— WiCyS National Mission</p>
+            </div>
 
-          <div className="mission-text">
-            WiCyS @ UIC is the official student chapter of Women in CyberSecurity, a national nonprofit dedicated to bringing together women in cybersecurity from academia, government, and industry.
-            <br /> <br />
-            We believe that a diverse workforce makes security stronger. Our chapter creates space for students of all backgrounds to learn, compete, connect with professionals, and launch careers in cybersecurity.
+            <div className="mission-text">
+              WiCyS @ UIC is the official student chapter of Women in CyberSecurity, a national nonprofit dedicated to bringing together women in cybersecurity from academia, government, and industry.
+              <br /> <br />
+              We believe that a diverse workforce makes security stronger. Our chapter creates space for students of all backgrounds to learn, compete, connect with professionals, and launch careers in cybersecurity.
+            </div>
           </div>
         </section>
 

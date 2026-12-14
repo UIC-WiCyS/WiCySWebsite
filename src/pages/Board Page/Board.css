@@ -154,11 +154,10 @@
 
 }
 
-h3,p{
+.teamMember h3, .teamMember p{
     margin:0;
     padding: 0;
     font-family: Inter;
-
 }
 
 /*name*/
