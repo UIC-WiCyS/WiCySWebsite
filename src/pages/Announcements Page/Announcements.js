@@ -91,6 +91,16 @@ export const announcements = [
         time: "8:37 AM",
         body: `churros for sale at the wicys lounge! 😋`
     },
+    {
+        date: "December 07, 2026",
+        time: "7:36 AM",
+        body: `GOOD LUCK ON FINALS EVERYONE!!!`
+    },
+    {
+        date: "December 12, 2026",
+        time: "11:46 AM",
+        body: `WINTER BREAK ❄️☃️ congrats to those who are graduating!! :D 🎉`
+    },
     // {
     //     date: "",
     //     time: "",

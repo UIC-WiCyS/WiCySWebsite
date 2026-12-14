@@ -18,8 +18,14 @@
 .footer-links {
   display: flex;
   flex-direction: column;
-  font-size: small;
+  font-size: large;
   /* font-family: Arial, Helvetica, sans-serif */
+}
+
+.logo {
+    width: auto;
+    height: 75px;
+    display: block;
 }
 
 @media (max-width: 820px) {

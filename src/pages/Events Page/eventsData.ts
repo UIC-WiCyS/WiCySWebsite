@@ -2,14 +2,6 @@ export const eventsData = [
     {
         name: "Current",
         events: [
-            {
-                img: "fall26/cisco_office_visit.png",
-                alt: "WiCyS x Cisco Office Visit"
-            },
-            {
-                img: "fall26/churros_hot_choco.png",
-                alt: "WiCyS Churros Fundraiser"
-            },
                 // {
                 //     img: "",
                 //     alt: ""
@@ -19,10 +11,23 @@ export const eventsData = [
                 //     alt: ""
                 // },
                 ],
-            },
-            {
+    },
+    {
         name: "Previous",
         events: [
+                ],
+    },
+    {
+        name: "Fall 2026",
+        events: [
+            {
+                img: "fall26/churros_hot_choco.png",
+                alt: "WiCyS Churros Fundraiser"
+            },
+            {
+                img: "fall26/cisco_office_visit.png",
+                alt: "WiCyS x Cisco Office Visit"
+            },
             {
                 img: "fall26/ditl_soc_analyst.png",
                 alt: "Day in the Life of a SOC Analyst"
