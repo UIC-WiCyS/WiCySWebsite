@@ -73,8 +73,20 @@ export default function Board26_27(){
                 </div>
             </div>
             
+
             <div className="team">
                 <h1 className="teamName"> Social Media </h1> 
+                <div className = "teamMember">
+                    {boardInfo26.mediaChair.map((member,index) => (
+                        <div key={index} className={`member ${getRole(member.role)}`}>
+                            <a href={member.linkedin}>
+                                {member.photo && <img src={`${import.meta.env.BASE_URL}.${member.photo}`}/>}
+                                <h3>{member.name}</h3>
+                                <p>{member.role}</p>
+                            </a>
+                        </div>
+                    ))}
+                </div>
                 <div className = "teamMember">
                     {boardInfo26.media.map((member,index) => (
                         <div key={index} className={`member ${getRole(member.role)}`}>
@@ -90,6 +102,17 @@ export default function Board26_27(){
 
             <div className="team"> 
                 <h1 className="teamName"> Web Dev </h1>
+                <div className = "teamMember">
+                    {boardInfo26.webChair.map((member,index) => (
+                        <div key={index} className={`member ${getRole(member.role)}`}>
+                            <a href={member.linkedin}>
+                                {member.photo && <img src={`${import.meta.env.BASE_URL}.${member.photo}`}/>}
+                                <h3>{member.name}</h3>
+                                <p>{member.role}</p>
+                            </a>
+                        </div>
+                    ))}
+                </div>
                 <div className = "teamMember">
                     {boardInfo26.web.map((member,index) => (
                         <div key={index} className={`member ${getRole(member.role)}`}>
