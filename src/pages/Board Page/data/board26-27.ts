@@ -61,7 +61,7 @@ export const boardInfo26 = {
             degree: "",
             photo: "/boardPhotos/2026-2027/chair/Malika.jpg"
         },
-        {/* Note: Update Photo*/
+        {
             name: "Alina Hajira",
             role: "Communications Committee",
             linkedin: "https://www.linkedin.com/in/alina-h-4508a2213",
@@ -96,7 +96,7 @@ export const boardInfo26 = {
             role: "Social Media Co-Chair",
             linkedin: "https://www.linkedin.com/in/valeria-marquez-enriquez-b3ba22361/",
             degree: "",
-            photo: "/boardPhotos/2026-2027/committee26/Valeria.jpg"
+            photo: "/boardPhotos/2026-2027/chair/Valeria.jpg"
         }
     ],
     "media": [
