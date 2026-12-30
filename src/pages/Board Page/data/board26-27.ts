@@ -61,7 +61,7 @@ export const boardInfo26 = {
             degree: "",
             photo: "/boardPhotos/2026-2027/chair/Malika.jpg"
         },
-        {/* Note: Update Photo*/
+        {
             name: "Alina Hajira",
             role: "Communications Committee",
             linkedin: "https://www.linkedin.com/in/alina-h-4508a2213",
@@ -83,21 +83,23 @@ export const boardInfo26 = {
             photo: "/boardPhotos/2026-2027/committee26/Esha.JPG"
         }
     ],
-    "media": [
+    "mediaChair": [
         {
             name: "Simran Ashraf",
-            role: "Social Media Chair",
+            role: "Social Media Co-Chair",
             linkedin: "https://www.linkedin.com/in/simran-ashraf-973836342/",
             degree: "",
             photo: "/boardPhotos/2026-2027/chair/Simran.JPG"
         },
         {
             name: "Valeria Marquez Enriquez",
-            role: "Social Media Committee",
+            role: "Social Media Co-Chair",
             linkedin: "https://www.linkedin.com/in/valeria-marquez-enriquez-b3ba22361/",
             degree: "",
-            photo: "/boardPhotos/2026-2027/committee26/Valeria.jpg"
-        },
+            photo: "/boardPhotos/2026-2027/chair/Valeria.jpg"
+        }
+    ],
+    "media": [
         {
             name: "Kim Ngan Tran",
             role: "Social Media Committee",
@@ -120,7 +122,7 @@ export const boardInfo26 = {
             photo: "/boardPhotos/2026-2027/committee26/Alliyah.JPG"
         }
     ],
-    "web": [
+    "webChair": [
         {
             name: "Hooriya Kazmi",
             role: "Web Admin Co-Chair",
@@ -134,7 +136,10 @@ export const boardInfo26 = {
             linkedin: "https://www.linkedin.com/in/josephine-b-l/",
             degree: "",
             photo: "/boardPhotos/2026-2027/chair/Josephine.JPG"
-        },
+        }
+        
+    ],
+    "web": [
         {
             name: "Angela Camargo",
             role: "Web Admin Committee",

@@ -49,7 +49,7 @@ export const boardInfo25 = {
     "comms": [
         {
             name: "Ammani Khan",
-            role: "Communications chair",
+            role: "Communications Chair",
             linkedin: "https://www.linkedin.com/in/ammanikhan",
             degree: "",
             photo: "/boardPhotos/2025-2026/chair25-26/ammani.jpg"
@@ -72,14 +72,14 @@ export const boardInfo25 = {
     "media": [
         {
             name: "Breanna Brown",
-            role: "Social Media chair",
+            role: "Social Media Chair",
             linkedin: "https://www.linkedin.com/in/brebrown795/",
             degree: "",
             photo: "/boardPhotos/2025-2026/chair25-26/bre.jpg"
         },
         {
             name: "Srijani Prekki",
-            role: "Social Media chair",
+            role: "Social Media Chair",
             linkedin: "https://www.linkedin.com/in/srijani-prekki/",
             degree: "",
             photo: "/boardPhotos/2025-2026/chair25-26/srijani.jpg"
@@ -95,7 +95,7 @@ export const boardInfo25 = {
     "fund": [
         {
             name: "Deeya Rawat",
-            role: "Fundraising chair",
+            role: "Fundraising Chair",
             linkedin: "https://www.linkedin.com/in/deeyarawat/",
             degree: "",
             photo: "/boardPhotos/2025-2026/chair25-26/deeya.jpg"
@@ -118,14 +118,14 @@ export const boardInfo25 = {
     "web": [
         {
             name: "Martha Barraza",
-            role: "Web Admin chair",
+            role: "Web Admin Chair",
             linkedin: "https://www.linkedin.com/in/martha-barraza",
             degree: "",
             photo: "/boardPhotos/2025-2026/chair25-26/martha.jpg"
         },
         {
             name: "Hooriya Kazmi",
-            role: "Web Admin chair",
+            role: "Web Admin Chair",
             linkedin: "https://www.linkedin.com/in/hkazmi1/",
             degree: "",
             photo: "/boardPhotos/2025-2026/chair25-26/hooriya.jpg"
